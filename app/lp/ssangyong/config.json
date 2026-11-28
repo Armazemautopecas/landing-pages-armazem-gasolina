@@ -1,0 +1,235 @@
+{
+  "_doc": "LP geral SsangYong (/lp/ssangyong/), noindex. Estoque = saldo disponível no M8 em 28/11/2026, por família. Slug próprio = último segmento da URL (rastreio /wa/ssangyong).",
+  "slug": "ssangyong",
+  "categoria": "veiculo",
+  "veiculo_key": "ssangyong",
+  "veiculo": {
+    "marca_aliases": [
+      "SSANGYONG",
+      "SSANG YONG",
+      "SSANG-YONG"
+    ],
+    "modelo_aliases": [
+      "ACTYON",
+      "ACTYON SPORTS",
+      "KORANDO",
+      "KYRON",
+      "REXTON"
+    ]
+  },
+  "trust_bar": {
+    "items": [
+      {
+        "icon": "shield",
+        "ttl": "Peças Certificadas",
+        "sub": "Procedência garantida",
+        "num": "100%"
+      },
+      {
+        "icon": "box",
+        "ttl": "Despacho Rápido",
+        "sub": "Saída em 24h úteis",
+        "num": "24h"
+      },
+      {
+        "icon": "gear",
+        "ttl": "Anos no Mercado",
+        "sub": "Especialista em linha asiática",
+        "num": "+12"
+      },
+      {
+        "icon": "factory",
+        "ttl": "Pedidos Entregues",
+        "sub": "Em todo o Brasil",
+        "num": "+20k"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "PEÇAS E MANUTENÇÃO PRO SEU SSANGYONG.",
+    "h1_linha1": "PEÇAS",
+    "h1_linha2": "SSANGYONG",
+    "h1_sub": "Actyon, Korando, Kyron e Rexton",
+    "sub": "Suspensão, filtros, freio, motor e injeção com estoque. Veja abaixo o que temos pro seu SsangYong.",
+    "foto_static": "assets/ssangyong-static.webp",
+    "foto_alt": "SsangYong Actyon",
+    "bg_position_mobile": "50% 50%",
+    "bg_position_desktop": "62% center",
+    "cta_mobile_label": "FALAR COM O VENDEDOR AGORA"
+  },
+  "why": {
+    "h2_l1": "Asiáticos com expertise.",
+    "h2_l2": "",
+    "h2_l2_red": "+12 anos no nicho",
+    "items": [
+      {
+        "num": "01",
+        "ttl": "Linha asiática é o que a gente faz.",
+        "body": "Atendemos SsangYong, Lifan, Effa, JAC, Chery e outras marcas asiáticas há mais de uma década. Trabalhamos com peças direto de fábrica e mantemos estoque próprio pra SsangYong em Chapecó/SC."
+      },
+      {
+        "num": "02",
+        "ttl": "Compatibilidade conferida.",
+        "body": "Antes de despachar, a gente confere o ano e o chassi do seu SsangYong pra garantir que a peça serve. Sem ‘deve servir’, sem retrabalho."
+      },
+      {
+        "num": "03",
+        "ttl": "Despacho rápido pra todo Brasil.",
+        "body": "Estoque próprio em Chapecó/SC. Pagamento confirmado até as 15h em dia útil sai no mesmo dia, com entrega rastreada. Seu SsangYong não fica parado esperando."
+      }
+    ]
+  },
+  "wa": {
+    "hero_link": "Olá, quero falar com vendedor sobre peças pro meu SsangYong.",
+    "fab_default": "Olá, quero falar com vendedor sobre peças pro meu SsangYong.",
+    "final_cta": "Olá, quero falar com vendedor sobre peças pro meu SsangYong."
+  },
+  "final_cta": {
+    "h2_l1": "Pronto pra",
+    "h2_l2_red_l1": "colocar o SsangYong",
+    "h2_l2_red_l2": "em dia",
+    "sub_pre": "Manda mensagem que a gente cota, confere compatibilidade e despacha.",
+    "sub_anchor": "",
+    "sub_post": "",
+    "btn": "FALAR COM O VENDEDOR AGORA",
+    "microtext_pre": "WhatsApp",
+    "microtext_post": "— resposta em minutos, de segunda a sexta."
+  },
+  "content": {
+    "faqs": {
+      "sintomas": {
+        "q": "Vocês têm a peça do meu SsangYong?",
+        "a": "A lista \"O que temos\" no começo da página mostra as famílias com estoque hoje. Para confirmar a sua, mande no WhatsApp a peça, o modelo e o ano: a gente confere a compatibilidade e passa preço e prazo."
+      },
+      "qualidade": {
+        "q": "Qual a procedência das peças do SsangYong?",
+        "a": "Trabalhamos com peças originais (genuínas SsangYong/equivalentes de fábrica) e primeira linha homologada. Pra cada item indicamos as opções disponíveis e preços — você escolhe conforme sua necessidade. Não trabalhamos com paralelo de procedência duvidosa."
+      },
+      "calibracao": {
+        "q": "Vocês atendem outras marcas asiáticas além de SsangYong?",
+        "a": "Sim. Atendemos toda linha asiática: Lifan, Effa, JAC, Chery, BYD, Hafei, Geely e outras. Conhecemos as particularidades de cada modelo e sabemos onde achar peças que outras lojas dizem \"não tem\"."
+      },
+      "preco": {
+        "q": "Quanto custa a peça do meu SsangYong?",
+        "a": "Cada peça tem preço próprio. Mande no WhatsApp a peça, o modelo e o ano que a gente passa o valor."
+      },
+      "compatibilidade": {
+        "q": "Como sei que a peça serve no meu carro?",
+        "a": "Pedimos o ano de fabricação e a versão (motor, câmbio) ou o número do chassi. Com isso a gente confirma compatibilidade antes de despachar. Manda uma foto do antigo se ajudar."
+      },
+      "troca": {
+        "q": "E se a peça não servir?",
+        "a": "A gente resolve: troca sem custo ou reembolso integral. Por isso pedimos os dados de compatibilidade antes — pra evitar essa situação. Mas se acontecer, é simples."
+      },
+      "prazo": {
+        "q": "Prazo de entrega e formas de pagamento?",
+        "a": "Pagamento confirmado até as 15h em dia útil, despachamos no mesmo dia. Entrega rastreada pra todo Brasil de Chapecó/SC. PIX, boleto e cartão em até 10x. Toda compra sai com nota fiscal eletrônica."
+      },
+      "pagamento": {
+        "q": "Atendem oficina e frotista?",
+        "a": "Sim, temos condição especial pra oficina parceira e frota. Chame no WhatsApp informando o volume e a gente alinha preço e prazo."
+      }
+    }
+  },
+  "seo": {
+    "title": "Peças SsangYong: Actyon, Korando, Kyron e Rexton",
+    "description": "Peças pra SsangYong com estoque em Chapecó/SC: veja o que temos e chame no WhatsApp. Despacho pra todo Brasil.",
+    "og_image": "assets/ssangyong-static-og.webp",
+    "og_image_alt": "SsangYong Actyon",
+    "twitter_description": "Peças pra SsangYong com atendimento no WhatsApp.",
+    "canonical_path": "/lp/ssangyong/",
+    "product": {
+      "name": "Peças para SsangYong",
+      "description": "Peças para SsangYong Actyon, Korando, Kyron e Rexton, com despacho pra todo Brasil.",
+      "brands": [
+        "SsangYong"
+      ],
+      "vehicles": [
+        "SsangYong Actyon",
+        "SsangYong Korando",
+        "SsangYong Kyron",
+        "SsangYong Rexton"
+      ],
+      "free_shipping": false
+    }
+  },
+  "estoque": {
+    "eyebrow": "Peças pro seu SsangYong",
+    "h2_l1": "O que temos",
+    "h2_l2": "por família",
+    "lead": "Nem toda peça da família existe em estoque pra todo ano e motor. Mande modelo e ano que a gente confere na hora.",
+    "cta_texto": "Mande a peça, o modelo e o ano.",
+    "temos": [
+      {
+        "ttl": "Injeção diesel",
+        "ex": "bico injetor (Actyon, Korando, Rexton), válvula IMV da bomba (Actyon)"
+      },
+      {
+        "ttl": "Suspensão e direção",
+        "ex": "amortecedor e bieleta (Actyon, Korando, Rexton), bucha de bandeja (Actyon, Korando, Kyron, Rexton), pivô e terminal (Actyon, Korando)"
+      },
+      {
+        "ttl": "Filtros",
+        "ex": "óleo (Actyon, Korando, Kyron), combustível (Actyon, Korando, Kyron, Rexton), ar (Actyon, Korando), cabine (Korando, Rexton)"
+      },
+      {
+        "ttl": "Freio",
+        "ex": "pastilha (Actyon, Korando, Rexton), sapata (Actyon, Korando), disco (Korando)"
+      },
+      {
+        "ttl": "Motor",
+        "ex": "bronzina, pistão e polia (Actyon, Korando, Kyron, Rexton), corrente e tensor (Actyon, Korando, Rexton), válvulas (Actyon)"
+      },
+      {
+        "ttl": "Arrefecimento",
+        "ex": "reservatório (Actyon, Korando, Kyron, Rexton), válvula termostática (Actyon, Korando), radiador de água (Actyon)"
+      },
+      {
+        "ttl": "Rolamento, coxins e retentores",
+        "ex": "rolamento (Actyon, Kyron), coxim do motor (Actyon, Korando, Rexton), retentores (Actyon, Korando, Kyron, Rexton)"
+      },
+      {
+        "ttl": "Elétrica e luzes",
+        "ex": "alternador (Actyon), sensores (Actyon, Korando, Rexton), lanterna (Actyon, Kyron, Rexton), farol (Korando, Kyron)"
+      }
+    ],
+    "consulte": [
+      {
+        "ttl": "Bomba d’água",
+        "ex": ""
+      },
+      {
+        "ttl": "Junta do cabeçote",
+        "ex": ""
+      },
+      {
+        "ttl": "Kit de embreagem",
+        "ex": ""
+      },
+      {
+        "ttl": "Bomba injetora",
+        "ex": ""
+      },
+      {
+        "ttl": "Bomba de óleo",
+        "ex": ""
+      },
+      {
+        "ttl": "Bomba de combustível",
+        "ex": ""
+      },
+      {
+        "ttl": "Sensor de oxigênio",
+        "ex": ""
+      },
+      {
+        "ttl": "Motor de partida",
+        "ex": ""
+      },
+      {
+        "ttl": "Retrovisor",
+        "ex": ""
+      }
+    ]
+  }
+}
