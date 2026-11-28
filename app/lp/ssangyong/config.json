@@ -178,7 +178,7 @@
       },
       {
         "ttl": "Motor",
-        "ex": "bronzina, pistão e polia (Actyon, Korando, Kyron, Rexton), corrente e tensor (Actyon, Korando, Rexton), válvulas (Actyon)"
+        "ex": "bronzina e polia (Actyon, Korando, Kyron, Rexton), pistão (Actyon, Kyron, Rexton), corrente e tensor (Actyon, Korando, Rexton), válvulas (Actyon)"
       },
       {
         "ttl": "Arrefecimento",
@@ -190,7 +190,7 @@
       },
       {
         "ttl": "Elétrica e luzes",
-        "ex": "alternador (Actyon), sensores (Actyon, Korando, Rexton), lanterna (Actyon, Kyron, Rexton), farol (Korando, Kyron)"
+        "ex": "alternador (Actyon), sensores (Actyon, Korando, Rexton), lanterna (Actyon, Kyron, Rexton), farol de milha (Kyron)"
       }
     ],
     "consulte": [
