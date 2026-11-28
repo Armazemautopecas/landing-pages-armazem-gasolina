@@ -14,7 +14,7 @@ import { buildJsonLd } from './lib/jsonld';
 import CRITICAL_CSS from './criticalCss';
 
 // Versão 2 das LPs Lifan (28/11/2026): mesma página da v1 + bloco "o que temos"
-// logo abaixo do topo. Fica numa URL de demonstração (/pecas-lifan-<m>-v2/),
+// logo abaixo do topo. Fica numa URL de demonstração (/pecas-lifan-<m>/v2/),
 // fora do Google (noindex) e sem anúncio apontando, até o Vinicius aprovar.
 // O cfg.slug é o MESMO da v1 (pecas-lifan-<m>): o link do WhatsApp passa pela
 // mesma bridge /wa/<slug> e o painel de anúncios conta igual.

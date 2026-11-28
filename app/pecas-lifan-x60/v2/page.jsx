@@ -1,5 +1,5 @@
 import CFG from './config.json';
-import LifanV2Page, { v2Metadata } from '../_components/LifanV2Page';
+import LifanV2Page, { v2Metadata } from '../../_components/LifanV2Page';
 
 export const dynamic = 'force-static';
 export const metadata = v2Metadata(CFG);
