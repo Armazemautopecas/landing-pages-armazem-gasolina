@@ -1,0 +1,222 @@
+{
+  "_doc": "LP Lifan 620 v2 (28/11/2026): v1 + bloco \"o que temos\" por família (saldo M8 28/11). Demonstração, noindex. slug = o da v1 (mesmo rastreio).",
+  "slug": "pecas-lifan-620",
+  "categoria": "veiculo",
+  "veiculo_key": "pecas-lifan-620",
+  "veiculo": {
+    "marca_aliases": [
+      "LIFAN"
+    ],
+    "modelo_aliases": [
+      "620"
+    ]
+  },
+  "trust_bar": {
+    "items": [
+      {
+        "icon": "shield",
+        "ttl": "Peças Certificadas",
+        "sub": "Procedência garantida",
+        "num": "100%"
+      },
+      {
+        "icon": "box",
+        "ttl": "Despacho Rápido",
+        "sub": "Saída em 24h úteis",
+        "num": "24h"
+      },
+      {
+        "icon": "gear",
+        "ttl": "Anos no Mercado",
+        "sub": "Especialista em linha asiática",
+        "num": "+12"
+      },
+      {
+        "icon": "factory",
+        "ttl": "Pedidos Entregues",
+        "sub": "Em todo o Brasil",
+        "num": "+20k"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "PEÇAS E MANUTENÇÃO PRO SEU LIFAN.",
+    "h1_linha1": "PEÇAS PRA",
+    "h1_linha2": "LIFAN 620",
+    "h1_sub": "Linha asiática é nosso nicho.",
+    "sub": "Bronzina, juntas, rolamento de roda e suspensão a pronta entrega. Veja abaixo o que temos.",
+    "foto_static": "assets/lifan-620-static.webp",
+    "foto_alt": "Lifan 620 em destaque",
+    "bg_position_mobile": "50% 50%",
+    "bg_position_desktop": "62% center",
+    "cta_mobile_label": "FALAR COM O VENDEDOR AGORA"
+  },
+  "why": {
+    "h2_l1": "Asiáticos com expertise.",
+    "h2_l2": "",
+    "h2_l2_red": "+12 anos no nicho",
+    "items": [
+      {
+        "num": "01",
+        "ttl": "Linha asiática é o que a gente faz.",
+        "body": "Atendemos Lifan, Effa, JAC, Chery e outras marcas chinesas há mais de uma década. Trabalhamos com peças direto de fábrica e mantemos estoque próprio do 620 em Chapecó/SC."
+      },
+      {
+        "num": "02",
+        "ttl": "Compatibilidade conferida.",
+        "body": "Antes de despachar, a gente confere o ano e o chassi do seu 620 pra garantir que a peça serve. Sem ‘deve servir’, sem retrabalho."
+      },
+      {
+        "num": "03",
+        "ttl": "Despacho rápido pra todo Brasil.",
+        "body": "Estoque próprio em Chapecó/SC. Pagamento confirmado até as 15h em dia útil sai no mesmo dia, com entrega rastreada. Seu 620 não fica parado esperando."
+      }
+    ]
+  },
+  "wa": {
+    "hero_link": "Olá! Tenho um Lifan 620, ano: ____. Preciso da peça: ____",
+    "fab_default": "Olá! Tenho um Lifan 620, ano: ____. Preciso da peça: ____",
+    "final_cta": "Olá! Tenho um Lifan 620, ano: ____. Preciso da peça: ____"
+  },
+  "final_cta": {
+    "h2_l1": "Pronto pra",
+    "h2_l2_red_l1": "colocar o 620",
+    "h2_l2_red_l2": "em dia",
+    "sub_pre": "Manda mensagem que a gente cota, confere compatibilidade e despacha.",
+    "sub_anchor": "",
+    "sub_post": "",
+    "btn": "FALAR COM O VENDEDOR AGORA",
+    "microtext_pre": "WhatsApp",
+    "microtext_post": "— atende a qualquer hora, todos os dias."
+  },
+  "content": {
+    "faqs": {
+      "sintomas": {
+        "q": "Vocês têm a peça do meu Lifan 620?",
+        "a": "A lista \"O que temos\" no começo da página mostra as famílias de peça com estoque hoje. Para confirmar a sua, mande no WhatsApp o nome da peça e o ano do 620: a gente confere a compatibilidade e passa preço e prazo."
+      },
+      "qualidade": {
+        "q": "Qual a procedência das peças do Lifan 620?",
+        "a": "Trabalhamos com peças originais (genuínas Lifan/equivalentes de fábrica) e primeira linha homologada. Pra cada item indicamos as opções disponíveis e preços — você escolhe conforme sua necessidade. Não trabalhamos com paralelo de procedência duvidosa."
+      },
+      "calibracao": {
+        "q": "Vocês atendem outras marcas chinesas além de Lifan?",
+        "a": "Sim. Atendemos toda linha asiática: Lifan, Effa, JAC, Chery, BYD, Hafei, Geely e outras. Conhecemos as particularidades de cada modelo e sabemos onde achar peças que outras lojas dizem \"não tem\"."
+      },
+      "preco": {
+        "q": "Quanto custa a peça do Lifan 620?",
+        "a": "Cada peça tem preço próprio e o estoque muda todo dia. Mande no WhatsApp o nome da peça e o ano do carro que a gente passa o valor das opções disponíveis."
+      },
+      "compatibilidade": {
+        "q": "Como sei que a peça serve no meu carro?",
+        "a": "Pedimos o ano de fabricação e a versão (motor, câmbio) ou o número do chassi. Com isso a gente confirma compatibilidade antes de despachar. Manda uma foto do antigo se ajudar."
+      },
+      "troca": {
+        "q": "E se a peça não servir?",
+        "a": "A gente resolve: troca sem custo ou reembolso integral. Por isso pedimos os dados de compatibilidade antes — pra evitar essa situação. Mas se acontecer, é simples."
+      },
+      "prazo": {
+        "q": "Prazo de entrega e formas de pagamento?",
+        "a": "Pagamento confirmado até as 15h em dia útil, despachamos no mesmo dia. Entrega rastreada pra todo Brasil de Chapecó/SC. PIX, boleto e cartão em até 10x. Toda compra sai com nota fiscal eletrônica."
+      },
+      "pagamento": {
+        "q": "Atendem oficina e frotista?",
+        "a": "Sim, temos condição especial pra oficina parceira e frota. Chame no WhatsApp informando o volume e a gente alinha preço e prazo."
+      }
+    },
+    "testimonials": [
+      {
+        "q": "Peça cara, mas aqui o preço estava bem melhor. Fiz o pix na sexta, a peça chegou na segunda. Original, já foi instalada, ficou perfeito. Ganharam um bom cliente.",
+        "name": "Ton R.",
+        "role": "Automaticar · Londrina/PR"
+      },
+      {
+        "q": "Recebi as peças conforme pedido, originais. Entrega e rastreio muito bom e fácil. Obrigado Vanderson pelo atendimento.",
+        "name": "Ramon R.",
+        "role": "Local Guide do Google · 53 avaliações"
+      },
+      {
+        "q": "Fui muito bem atendido, a peça veio corretamente, com qualidade. Com certeza voltarei a comprar. Super indico a loja Armazém Auto Peças.",
+        "name": "Marcelo M.",
+        "role": "Cliente, Erechim/RS"
+      },
+      {
+        "q": "Atendimento ímpar, gentileza e presteza absoluta. Com certeza comprarei novamente.",
+        "name": "Joaquim F.",
+        "role": "Cliente Armazém"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Peças e Manutenção Lifan 620 — Armazém Auto Peças",
+    "description": "Peças pro Lifan 620 com estoque em Chapecó/SC: veja o que temos e chame no WhatsApp. Despacho pra todo Brasil.",
+    "og_image": "assets/lifan-620-static-og.webp",
+    "og_image_alt": "Lifan 620 em destaque",
+    "twitter_description": "Peças, filtros, freio e embreagem pro Lifan 620 — atendimento direto no WhatsApp.",
+    "canonical_path": "/pecas-lifan-620/",
+    "product": {
+      "name": "Peças para Lifan 620",
+      "description": "Peças para Lifan 620: motor, rolamento de roda dianteira, suspensão, freio e partida. Despacho pra todo Brasil.",
+      "brands": [
+        "Lifan"
+      ],
+      "vehicles": [
+        "Lifan 620"
+      ],
+      "price_range": "R$ 50 - R$ 1.500",
+      "free_shipping": false
+    }
+  },
+  "estoque": {
+    "eyebrow": "Peças pro Lifan 620",
+    "h2_l1": "O que temos",
+    "h2_l2": "pro seu 620",
+    "lead": "Confira antes de chamar. Não achou a sua peça na lista? Pergunte mesmo assim: a gente confere na hora.",
+    "cta_texto": "Mande a peça e o ano do seu 620.",
+    "temos": [
+      {
+        "ttl": "Motor",
+        "ex": "bronzina, jogo de juntas, anéis"
+      },
+      {
+        "ttl": "Rolamento de roda dianteira"
+      },
+      {
+        "ttl": "Suspensão",
+        "ex": "bandeja inferior, amortecedor dianteiro e traseiro, batente, cubo de roda traseira"
+      },
+      {
+        "ttl": "Freio e partida",
+        "ex": "pastilha traseira, motor de partida"
+      }
+    ],
+    "consulte": [
+      {
+        "ttl": "Parachoque",
+        "ex": "compra a caminho"
+      },
+      {
+        "ttl": "Kit de embreagem"
+      },
+      {
+        "ttl": "Alternador"
+      },
+      {
+        "ttl": "Bomba de combustível"
+      }
+    ],
+    "nao": [
+      {
+        "ttl": "Lataria",
+        "ex": "porta, capô, para-lama, teto e vidros"
+      },
+      {
+        "ttl": "Câmbio completo"
+      },
+      {
+        "ttl": "Motor completo",
+        "ex": "vendemos as peças do motor, não o motor montado"
+      }
+    ]
+  }
+}
