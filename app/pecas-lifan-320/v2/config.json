@@ -74,9 +74,9 @@
     ]
   },
   "wa": {
-    "hero_link": "Olá! Tenho um Lifan 320, ano: ____. Preciso da peça: ____",
-    "fab_default": "Olá! Tenho um Lifan 320, ano: ____. Preciso da peça: ____",
-    "final_cta": "Olá! Tenho um Lifan 320, ano: ____. Preciso da peça: ____"
+    "hero_link": "Olá, quero falar com vendedor sobre peças pro meu Lifan 320.",
+    "fab_default": "Olá, quero falar com vendedor sobre peças pro meu Lifan 320.",
+    "final_cta": "Olá, quero falar com vendedor sobre peças pro meu Lifan 320."
   },
   "final_cta": {
     "h2_l1": "Pronto pra",
